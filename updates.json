@@ -1,1 +1,18 @@
-{ "addons": { "ai-tab-alert@imintune.dev": { "updates": [] } } }
+{
+  "addons": {
+    "ai-tab-alert@imintune.dev": {
+      "updates": [
+        {
+          "version": "5.0.38",
+          "update_link": "https://github.com/jasoncayen-star/AI-Tab-Alert-Updates/releases/download/v5.0.38/58ad971ef96844948278-5.0.38.xpi",
+          "update_hash": "sha256:b18f2b94582c4cb7e57d43be64736014d4cb351202a37f8db4bda24b5cc25fb4",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
