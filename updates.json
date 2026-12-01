@@ -61,6 +61,16 @@
               "strict_min_version": "140.0"
             }
           }
+        },
+        {
+          "version": "5.0.46",
+          "update_link": "https://github.com/jasoncayen-star/AI-Tab-Alert-Updates/releases/download/v5.0.46/58ad971ef96844948278-5.0.46.xpi",
+          "update_hash": "sha256:98f09c2032f209486f2bf744a5436a078ed143abd13e9180738397301ddbf3f5",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
         }
       ]
     }
